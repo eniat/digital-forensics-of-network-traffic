@@ -13,8 +13,9 @@ The packet capture files are included as supporting evidence. They do not need t
 ```text
 .
 ├── Digital Forensics Report .pdf
-├── Business Network Capture.pcap
-├── Engineering Network Capture.pcap
+├── PCAP files/
+│   ├── Business Network Capture.pcap
+│   └── Engineering Network Capture.pcap
 └── README.md
 ```
 
@@ -143,3 +144,15 @@ Digital forensic planning, packet analysis, Wireshark filtering, chain of custod
 This repository is centred on the final report and supporting PCAP evidence. It does not include automated analysis scripts, forensic images, memory dumps or endpoint logs.
 
 Further investigation would require host-based evidence, verified timelines, log correlation and formal evidence acquisition.
+
+## Evidence notice 
+
+The packet capture files and investigation scenario in this repository are synthetic academic materials created for a simulated forensic investigation. They do not contain real customer data, live organisational traffic, personal data, real credentials, or confidential incident evidence. Any credentials, hostnames, organisations, IP addresses, or attack activity shown in the report or packet captures are fictional and used only for analysis and demonstration.
+
+## Usage Notice
+
+This repository is provided for portfolio and review purposes only.
+
+All rights are reserved. No permission is granted to copy, redistribute, submit, or reuse this work, in whole or in part, for academic coursework, assessment, or commercial purposes.
+
+Where this repository relates to university coursework, it is shared only to demonstrate my own technical work and should not be used by other students as a submission or solution.
