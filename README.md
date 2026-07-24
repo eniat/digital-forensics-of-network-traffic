@@ -12,7 +12,7 @@ The packet capture files are included as supporting evidence. They do not need t
 
 ```text
 .
-├── Digital Forensics Report .pdf
+├── DigitalForensicsReport.pdf
 ├── PCAP files/
 │   ├── Business Network Capture.pcap
 │   └── Engineering Network Capture.pcap
@@ -21,7 +21,7 @@ The packet capture files are included as supporting evidence. They do not need t
 
 ## Report
 
-`Digital Forensics Report .pdf` is the primary artefact in this repository.
+`DigitalForensicsReport.pdf` is the primary artefact in this repository.
 
 The report covers:
 
